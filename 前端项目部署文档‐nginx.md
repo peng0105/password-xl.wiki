@@ -86,19 +86,19 @@ http {
 > 以上为http服务部署，https版本部署比较复杂，如有需要可联系作者
 
 
-## 下载password-XL前端部署文件并放置在 **/password-xl/** 目录下
+### 下载password-XL前端部署文件并放置在 **/password-xl/** 目录下
 
 
-## 进入password-XL目录并解压前端部署文件
+### 进入password-XL目录并解压前端部署文件
 
 ```
 cd /password-xl && tar -zxvf password-XL.tar.gz ./
 ```
 
-## 启动nginx
+### 启动nginx
 
 ```
 ./nginx/sbin/nginx
 ```
 
-## 至此前端项目部署完成，感谢您的使用，如有任何问题欢迎留言或联系作者
+### 至此前端项目部署完成，感谢您的使用，如有任何问题欢迎留言或联系作者
