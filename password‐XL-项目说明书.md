@@ -27,16 +27,16 @@ password-XL 提供了丰富的功能及高度定制化的设计，以满足不�
 <img src="https://github.com/user-attachments/assets/7340d627-245d-4b41-8b68-dc7acabe5f99" width="30%" style="border-radius: 5px;margin: 2% 1%"/>
 <img src="https://github.com/user-attachments/assets/cef16993-b9b4-49c4-8807-858691ac423f" width="30%" style="border-radius: 5px;margin: 2% 1%"/>
 
-* **备份与恢复：** 支持对密码文件进行备份和恢复，进一步确保密码数据安全
-
-<img src="https://github.com/user-attachments/assets/a754bd7a-7bd2-4cbc-8b4d-7c4751857653" width="30%" style="border-radius: 5px;margin: 2% 1%"/>
-
 * **手机端支持：** 您可以通过手机浏览器访问该工具，随时随地管理密码
 
 <img src="https://github.com/user-attachments/assets/ce9259c0-d926-4d90-9577-ae010112dcf5" width="20%" style="border-radius: 5px;margin: 2% 1%"/>
 <img src="https://github.com/user-attachments/assets/9c893756-597b-4676-98a1-05d46ed43b4b" width="20%" style="border-radius: 5px;margin: 2% 1%"/>
 <img src="https://github.com/user-attachments/assets/ee118324-caab-4e5f-8e30-4032f6a17e3b" width="20%" style="border-radius: 5px;margin: 2% 1%"/>
 <img src="https://github.com/user-attachments/assets/0c6ee4a3-c909-41c0-9237-c66204b3a2f6" width="20%" style="border-radius: 5px;margin: 2% 1%"/>
+
+* **备份与恢复：** 支持对密码文件进行备份和恢复，进一步确保密码数据安全
+
+<img src="https://github.com/user-attachments/assets/a754bd7a-7bd2-4cbc-8b4d-7c4751857653" width="30%" style="border-radius: 5px;margin: 2% 1%"/>
 
 * **密码生成器：** 在创建密码时，您可以通过`密码生成器`快速**生成安全的随机密码**，并根据需要调整密码的组成和长度
 
