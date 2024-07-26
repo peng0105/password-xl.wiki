@@ -35,15 +35,9 @@ password-XL 提供了丰富的功能及高度定制化的设计，以满足不�
 
 * **密码回收站：** 您可以在`密码回收站`中查看已删除的密码，并选择恢复或永久删除。请注意，回收站功能需手动开启
 
-<img src="README/images/回收站.png" width="20%" style="border-radius: 5px;margin: 2% 1%"/>
-
 * **密码标签：** 通过密码标签卡片，您可以对密码进行分类和筛选，非常方便的管理和查找您的密码
 
-<img src="README/images/标签.png" width="20%" style="border-radius: 5px;margin: 2% 1%"/>
-
 * **收藏密码：** 您可以将常用密码添加到`收藏夹`，以便快速通过收藏卡片访问
-
-<img src="README/images/收藏.png" width="20%" style="border-radius: 5px;margin: 2% 1%"/>
 
 * **自定义排序：** 支持按修改时间、创建时间、密码强度、密码名称对密码列表进行正序或倒序排列
 
