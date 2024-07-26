@@ -106,10 +106,10 @@ password-XL 提供了丰富的功能及高度定制化的设计，以满足不�
 
 **两个服务都部署：** 可以使用部署的前端页面将密码文件存储在私有服务中
 
-- [后端-docker部署文档](https://gitee.com/huanyp/password-xl/wikis/%E5%90%8E%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3-docker)
-- [后端-jar包部署文档](https://gitee.com/huanyp/password-xl/wikis/%E5%90%8E%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3-jar)
-- [前端-docker部署文档](https://gitee.com/huanyp/password-xl/wikis/%E5%89%8D%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3-docker)
-- [前端-nginx部署文档](https://gitee.com/huanyp/password-xl/wikis/%E5%89%8D%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3-nginx)
+- [后端-docker部署文档](https://github.com/peng0105/password-xl/wiki/%E5%90%8E%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E2%80%90docker)
+- [后端-jar包部署文档](https://github.com/peng0105/password-xl/wiki/%E5%90%8E%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E2%80%90jar)
+- [前端-docker部署文档](https://github.com/peng0105/password-xl/wiki/%E5%89%8D%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E2%80%90docker)
+- [前端-nginx部署文档](https://github.com/peng0105/password-xl/wiki/%E5%89%8D%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E2%80%90nginx)
 
 ## 软件架构
 
@@ -135,9 +135,9 @@ password-XL 项目基于以下前后端技术架构开发：
 
 ## 技术支持
 
-[阿里云OSS注册指引](https://gitee.com/huanyp/password-xl/wikis/%E9%98%BF%E9%87%8C%E4%BA%91OSS%E6%B3%A8%E5%86%8C%E6%8C%87%E5%BC%95)
+[阿里云OSS注册指引](https://github.com/peng0105/password-xl/wiki/%E8%85%BE%E8%AE%AF%E4%BA%91COS%E6%B3%A8%E5%86%8C%E6%8C%87%E5%BC%95)
 
-[腾讯云COS注册指引](https://gitee.com/huanyp/password-xl/wikis/%E8%85%BE%E8%AE%AF%E4%BA%91COS%E6%B3%A8%E5%86%8C%E6%8C%87%E5%BC%95)
+[腾讯云COS注册指引](https://github.com/peng0105/password-xl/wiki/%E8%85%BE%E8%AE%AF%E4%BA%91COS%E6%B3%A8%E5%86%8C%E6%8C%87%E5%BC%95)
 
 ## 常见问题
 
