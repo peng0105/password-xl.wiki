@@ -24,8 +24,8 @@ password-XL 提供了丰富的功能及高度定制化的设计，以满足不�
 
 * **主题：** 我们提供**明亮**和**深色**两种主题，您可根据需要进行切换
 
-<img src="https://github.com/user-attachments/assets/7340d627-245d-4b41-8b68-dc7acabe5f99" width="30%" style="border-radius: 5px;margin: 2% 1%"/>
-<img src="https://github.com/user-attachments/assets/cef16993-b9b4-49c4-8807-858691ac423f" width="30%" style="border-radius: 5px;margin: 2% 1%"/>
+<img src="https://github.com/user-attachments/assets/3bc92099-23bc-4dcc-b812-edcaa36f019a" width="30%" style="border-radius: 5px;margin: 2% 1%"/>
+<img src="https://github.com/user-attachments/assets/d6b5b4cc-e476-40b8-825c-c4a5dc1a7910" width="30%" style="border-radius: 5px;margin: 2% 1%"/>
 
 * **手机端支持：** 您可以通过手机浏览器访问该工具，随时随地管理密码
 
@@ -106,18 +106,16 @@ password-XL 提供了丰富的功能及高度定制化的设计，以满足不�
 
 **两个服务都部署：** 可以使用部署的前端页面将密码文件存储在私有服务中
 
-## 部署文档：
-
-- [后端-docker部署](https://gitee.com/huanyp/password-xl/wikis/%E5%90%8E%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3-docker)
-- [后端-jar包部署](https://gitee.com/huanyp/password-xl/wikis/%E5%90%8E%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3-jar)
-- [前端-docker部署](https://gitee.com/huanyp/password-xl/wikis/%E5%89%8D%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3-docker)
-- [前端-nginx部署](https://gitee.com/huanyp/password-xl/wikis/%E5%89%8D%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3-nginx)
+- [后端-docker部署文档](https://gitee.com/huanyp/password-xl/wikis/%E5%90%8E%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3-docker)
+- [后端-jar包部署文档](https://gitee.com/huanyp/password-xl/wikis/%E5%90%8E%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3-jar)
+- [前端-docker部署文档](https://gitee.com/huanyp/password-xl/wikis/%E5%89%8D%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3-docker)
+- [前端-nginx部署文档](https://gitee.com/huanyp/password-xl/wikis/%E5%89%8D%E7%AB%AF%E9%A1%B9%E7%9B%AE%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3-nginx)
 
 ## 软件架构
 
 password-XL 项目基于以下前后端技术架构开发：
 
-#### 前端
+### 前端
 
 **开发语言：** typescript
 
@@ -127,7 +125,7 @@ password-XL 项目基于以下前后端技术架构开发：
 
 **UI组件库：** Element Plus
 
-#### 后端
+### 后端
 
 **开发语言：** Java
 
@@ -143,7 +141,7 @@ password-XL 项目基于以下前后端技术架构开发：
 
 ## 常见问题
 
-#### 1、主密码忘记了怎么办？
+### 1、主密码忘记了怎么办？
 
 很抱歉，由于密码安全机制，主密码一旦忘记没有任何办法查看密码数据。如您需要注销账号可以登录密码存储位置删除密码文件
 
@@ -152,8 +150,8 @@ password-XL 项目基于以下前后端技术架构开发：
 **私有服务：** 请到服务端密码数据存储目录删除您的用户名文件夹
 **本地存储：** 请到 C:\Users\您的用户名\AppData\Roaming\password-xl目录下删除setting.json和store.json两个文件。
 
-###### AppData是系统隐藏目录，可以通过地址栏输入C:\Users\您的用户名\AppData\Roaming\password-xl直接进入文件夹
+AppData是系统隐藏目录，可以通过地址栏输入C:\Users\您的用户名\AppData\Roaming\password-xl直接进入文件夹
 
-#### 2、如何迁移密码数据？
+### 2、如何迁移密码数据？
 
 您可以通过`设置->备份恢复`菜单下的备份恢复功能迁移密码数据。
