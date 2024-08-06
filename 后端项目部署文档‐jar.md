@@ -32,14 +32,14 @@ password = "123789"
 
 ### 启动程序
 
-linux：
+linux 后台运行：
 ```
-java -jar .\password-xl-service-1.0.0.jar --config=/password-xl-service/password-xl.toml --data=/password-xl-service
+nohup java -jar .\password-xl-service-1.0.0.jar --config=/password-xl-service/password-xl.toml --data=/password-xl-service 2>&1 &
 ```
 
-windows：
+windows 后台运行：
 ```
-java -jar .\password-xl-service-1.0.0.jar --config=D:/password-xl-service/password-xl.toml --data=D:/password-xl-service
+javaw -jar .\password-xl-service-1.0.0.jar --config=D:/password-xl-service/password-xl.toml --data=D:/password-xl-service
 ```
 
 > --config 指定用户配置文件
