@@ -1,2 +1,2 @@
 请参考视频：
-[阿里云OSS注册指引](https://password-xl-demo.oss-cn-beijing.aliyuncs.com/%E9%98%BF%E9%87%8C%E4%BA%91OSS%E6%B3%A8%E5%86%8C%E6%8C%87%E5%BC%95%E6%9C%80%E7%BB%88%E7%89%88%E6%9C%AC.mp4?Expires=1722921787&OSSAccessKeyId=TMP.3KeLMaG4KbJYMMVNNnWiAXQJa7Y1pwhmVpyd9sN9vFUPtsof1AAicVr5ufuW3mr3y5Tw9mxvAkFs29Ki6hNTf8yASguKG5&Signature=P9MaSKn07udlQkvryZlkZ9IeYIM%3D)
+[阿里云OSS注册指引](https://password-xl-demo.oss-cn-beijing.aliyuncs.com/%E9%98%BF%E9%87%8C%E4%BA%91OSS%E6%B3%A8%E5%86%8C%E6%8C%87%E5%BC%95%E6%9C%80%E7%BB%88%E7%89%88%E6%9C%AC.mp4)
