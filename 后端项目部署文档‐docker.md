@@ -30,13 +30,13 @@ password = "123789"
 linux：
 
 ```
-docker run --name password-xl-service -d --restart unless-stopped -p 8080:8080 -v /password-xl-service/:/data/ huangypeng/password-xl-service
+docker run --name password-xl-service -d --restart unless-stopped -p 8080:8080 -v /password-xl-service/:/password-xl-service/ huangypeng/password-xl-service
 ```
 
 windows：
 
 ```
-docker run --name password-xl-service -d --restart unless-stopped -p 8080:8080 -v D:/password-xl-service/:/data/ huangypeng/password-xl-service
+docker run --name password-xl-service -d --restart unless-stopped -p 8080:8080 -v D:/password-xl-service/:/password-xl-service/ huangypeng/password-xl-service
 ```
 
 ### 后端服务地址
