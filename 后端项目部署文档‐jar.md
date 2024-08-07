@@ -34,14 +34,12 @@ password = "123789"
 
 linux 后台运行：
 ```
-nohup java -jar .\password-xl-service-1.0.0.jar --config=/password-xl-service/password-xl.toml --data=/password-xl-service 2>&1 &
+nohup java -jar .\password-xl-service-1.0.0.jar --work-path=/password-xl-service 2>&1 &
 ```
 
 windows 后台运行：
 ```
-javaw -jar .\password-xl-service-1.0.0.jar --config=D:/password-xl-service/password-xl.toml --data=D:/password-xl-service
+javaw -jar .\password-xl-service-1.0.0.jar --work-path=D:/password-xl-service --data=D:/password-xl-service
 ```
 
-> --config 指定用户配置文件
-
-> --data 指定密码文件存储目录
+> --work-path 指定数据存储与配置文件目录，若不指定工作目录密码数据会默认存储在/password-xl-service目录，配置文件会自动在./password-xl.toml、/data/password-xl.toml、/password-xl.toml、/password-xl-service/password-xl.toml 路径中寻找
