@@ -139,6 +139,11 @@ password-XL 项目基于以下前后端技术架构开发：
 
 [腾讯云COS注册指引](https://github.com/peng0105/password-xl/wiki/%E8%85%BE%E8%AE%AF%E4%BA%91COS%E6%B3%A8%E5%86%8C%E6%8C%87%E5%BC%95)
 
+若您在使用过程中遇到任何问题，可以联系作者微信
+
+<img src="https://github.com/user-attachments/assets/2408589c-bb10-4afd-93bb-d22c94677af2" width="260px" />
+
+
 ## 常见问题
 
 ### 1、主密码忘记了怎么办？
