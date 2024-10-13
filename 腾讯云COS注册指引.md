@@ -6,6 +6,6 @@
 5. 配置Buket跨域规则
 6. 配置Buket权限
 
-注册过程中如有任何问题可联系作者微信：huangyanpeng1864
 
-感谢使用！
+
+感谢使用Password-XL，注册过程中如有任何问题可联系作者微信：huangyanpeng1864
