@@ -25,7 +25,7 @@
 
 在极空间系统中进入 **Docker** 页面。
 
-![](https://foruda.gitee.com/images/1768037530084671753/04a685f1_9560465.png)
+<img width="2159" height="800" alt="image" src="https://github.com/user-attachments/assets/4e5e8341-6939-4072-bd82-45beaa401379" />
 
 ---
 
@@ -61,8 +61,10 @@ services:
 
 示例截图如下：
 
-![](https://foruda.gitee.com/images/1768039536085127783/8dee1d64_9560465.png)
-![](https://foruda.gitee.com/images/1768037746908285043/619acb7a_9560465.png)
+<img width="1571" height="754" alt="image" src="https://github.com/user-attachments/assets/4be64eb0-009c-4688-b904-8e82f3a12ff4" />
+
+<img width="1230" height="701" alt="image" src="https://github.com/user-attachments/assets/4e7340d2-1206-428c-9477-f108d3530f38" />
+
 
 ---
 
@@ -70,7 +72,8 @@ services:
 
 点击 **创建项目**，稍等片刻即可看到容器启动成功。
 
-![](https://foruda.gitee.com/images/1768038151748865164/71112dcb_9560465.png)
+<img width="1563" height="748" alt="image" src="https://github.com/user-attachments/assets/d1dd40a3-d32d-4ab3-8250-4902fd3578b4" />
+
 
 ---
 
@@ -81,13 +84,14 @@ services:
 * 系统会自动生成一个 **随机登录密码**
 * 该密码会输出在 **容器日志** 中
 
-![](https://foruda.gitee.com/images/1768039615386555899/6416bd2e_9560465.png)
+<img width="1659" height="760" alt="image" src="https://github.com/user-attachments/assets/0dbd044f-e2a4-406d-a86a-26261068e47d" />
+
 
 同时，这个密码会被保存到你刚才选择的 NAS 目录的`password-xl.toml`文件中。
 
 建议将密码修改为自己容易记住但足够安全的密码，**修改后需要重启容器才会生效**。
 
-![](https://foruda.gitee.com/images/1768038283638824326/36d85116_9560465.png)
+<img width="1581" height="778" alt="image" src="https://github.com/user-attachments/assets/99f3247e-9bcd-4d2f-895b-21fa09675c96" />
 
 ---
 
@@ -110,7 +114,8 @@ http://NAS_IP:端口
 http://192.168.31.3:9080/
 ```
 
-![](https://foruda.gitee.com/images/1768038584768301091/11559347_9560465.png)
+<img width="2559" height="900" alt="image" src="https://github.com/user-attachments/assets/bda2460f-7bb3-454e-896a-7f2ef39c9c30" />
+
 
 ---
 
@@ -134,7 +139,7 @@ password-xl 支持多种密码存储方式：
 * 选择 **私有存储**
 * 使用容器日志中生成的初始密码或你后来手动修改过的密码
 
-![](https://foruda.gitee.com/images/1768039011467153572/2a188d7e_9560465.png)
+<img width="2559" height="800" alt="image" src="https://github.com/user-attachments/assets/df576684-a369-46e4-9233-0db77f1062d4" />
 
 ---
 
