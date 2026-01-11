@@ -2,10 +2,9 @@
 
 password-XL 是一个开源的密码管理项目，旨在为用户提供安全、便捷的密码管理服务。项目不仅功能丰富多样，还具备极高的安全性。代码已在 Github 开源，任何人都可以审查并免费使用，确保项目的透明性和可靠性。
 
-📦 NAS 部署教程已上线
-
-手把手教你在 NAS 上部署 password-xl
-👉 [点击查看部署文档](https://github.com/peng0105/password-xl/wiki/NAS-%E9%83%A8%E7%BD%B2-password%E2%80%90xl-%E6%95%99%E7%A8%8B)
+- 📦 NAS 部署教程已上线，手把手教你在 NAS 上部署 password-xl，[点击查看部署文档](https://github.com/peng0105/password-xl/wiki/NAS-%E9%83%A8%E7%BD%B2-password%E2%80%90xl-%E6%95%99%E7%A8%8B)
+- 🤖 新增AI批量导入功能，支持快速导入大量密码笔记，系统设置 ➡ 备份恢复 ➡ AI批量导入
+- ⚡ 优化快捷键体验：锁定/解锁：Alt + L、搜索：Ctrl + F、创建：Alt + N、保存：Ctrl + S、聚焦搜索：/
 
 ## 项目地址
 您可以通过以下链接立即体验 password-XL：
