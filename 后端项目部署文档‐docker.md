@@ -19,7 +19,7 @@ docker run -d \
   --restart unless-stopped \
   -p 8080:8080 \
   -v /password-xl-service:/password-xl-service \
-  huangypeng/password-xl-service
+  ccr.ccs.tencentyun.com/password-xl/password-xl-service:latest
 ```
 
 ### Windows 系统
@@ -30,7 +30,7 @@ docker run -d \
   --restart unless-stopped \
   -p 8080:8080 \
   -v D:/password-xl-service:/password-xl-service \
-  huangypeng/password-xl-service
+  ccr.ccs.tencentyun.com/password-xl/password-xl-service:latest
 ```
 
 > ⚠️ **重要说明**
