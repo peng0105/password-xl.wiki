@@ -50,7 +50,7 @@ services:
     volumes:
       - NAS目录:/password-xl-service
 ```
-
+> 启动后如果报CPU指令不支持的问题可以把镜像换成：ccr.ccs.tencentyun.com/password-xl/password-xl-service-jvm:latest
 ### 📌 关于 NAS 目录说明（非常重要）
 
 * 使用 **路径查询功能**，选择一个 **空目录** 即可
